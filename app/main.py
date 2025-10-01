@@ -1,12 +1,5 @@
-import sys
-
-
-def main():
-    sys.stdout.write("$ ")
-
-    # Wait for user input
-    input()
+from .my_shell import Shell
 
 
 if __name__ == "__main__":
-    main()
+    Shell().start()
